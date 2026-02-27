@@ -1,0 +1,1 @@
+void printHelloWorld(std::ostream& os);
